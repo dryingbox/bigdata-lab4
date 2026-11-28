@@ -1,0 +1,8 @@
+# Python / Spark 运行产物
+__pycache__/
+*.pyc
+spark-warehouse/
+metastore_db/
+derby.log
+*.log
+实验四 并行化数据挖掘算法设计.docx
